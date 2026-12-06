@@ -6,13 +6,13 @@ main { grid-area: main; min-width: 0; }
 }
 @font-face {
   font-family: 'Inter';
-  src: url('fonts/inter-18pt-regular.ttf');
+  src: url('fonts/Inter_18pt-Regular.ttf');
   font-weight: 400;
 }
 
 @font-face {
   font-family: 'Inter';
-  src: url('fonts/inter-18pt-bold.ttf');
+  src: url('fonts/Inter_18pt-Bold.ttf');
   font-weight: 700;
 }
 
