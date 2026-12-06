@@ -87,13 +87,13 @@ main {
 
 @font-face {
   font-family: 'Inter';
-  src: url('fonts/inter_18pt-Regular.ttf');
+  src: url('fonts/inter-18pt-Regular.ttf');
   font-weight: 400;
 }
 
 @font-face {
   font-family: 'Inter';
-  src: url('fonts/inter_18pt-Bold.ttf');
+  src: url('fonts/inter-18pt-Bold.ttf');
   font-weight: 700;
 }
 
